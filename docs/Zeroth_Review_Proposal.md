@@ -1,4 +1,4 @@
-Abstract
+Abstract:
 Current high-accuracy Brain-Computer Interfaces (BCIs) for text generation rely heavily on invasive 
 surgical implants, limiting their accessibility. Non-invasive alternatives using Electroencephalography 
 (EEG) struggle with low signal-to-noise ratios, individual brainwave variability, and the absence of clear 
@@ -10,7 +10,7 @@ Model (LLM). Furthermore, to bridge the gap between theoretical research and cli
 project engineers an end-to-end, real-time inference architecture (via FastAPI and Next.js) capable of 
 rendering decoded brainwaves with sub-second latency for edge-device deployment.
 
-Introduction
+Introduction:
 • The Context: Severe neuromotor diseases (like ALS or Locked-in Syndrome) strip patients of their 
 ability to speak or write, though their cognitive functions remain intact.
 • The Problem: While invasive BCIs (e.g., Neuralink, Utah Arrays) offer high fidelity, they require 
@@ -24,7 +24,7 @@ generate readable text in real-time.
 bedside to read their translated thoughts in real-time, operating efficiently on standard consumer 
 hardware.
 
-Research Gaps
+Research Gaps:
 Research Gap 1
 The Generalization Gap: Current models (like DeWave) are highly sensitive to the specific subjects in the 
 ZuCo dataset. They lack subject-agnostic transfer learning, meaning they perform poorly on new patients 
@@ -38,7 +38,7 @@ The Clinical Usability Gap: Existing research operates entirely offline in Pytho
 no end-to-end framework capable of streaming live EEG data and rendering the translations in a real-time 
 clinical dashboard.
 
-Objectives
+Objectives:
 • Objective 1 (Transfer Learning Pipeline): To develop a spatial-temporal EEG encoder pre-trained on 
 generalized motor/imagery EEG datasets to improve cross-subject generalization.
 • Objective 2 (Parameter-Efficient Model Optimization): To integrate a modern, quantized Large 
