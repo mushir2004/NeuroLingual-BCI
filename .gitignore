@@ -1,0 +1,37 @@
+# Virtual Environment
+bci_env/
+venv/
+.venv/
+
+# Processed Data & Raw Datasets
+data/
+*.npy
+*.npz
+*.pickle
+*.pkl
+*.mat
+*.edf
+*.csv
+
+# Model Checkpoints & Weights
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Frontend (Next.js)
+web/node_modules/
+web/.next/
+web/.env.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
